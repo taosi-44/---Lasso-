@@ -28,7 +28,7 @@ import seaborn as sns
 # 1. 数据读取
 # ==================================================
 
-df = pd.read_csv("./data/train.csv")
+df = pd.read_csv("train.csv")
 
 if "Id" in df.columns:
     df.drop("Id", axis=1, inplace=True)
